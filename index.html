@@ -1,10 +1,13 @@
 <!DOCTYPE html>
+<!-- The page around the content of src/index.md (pandoc template). Edit the
+     look here, the words in src/index.md, then run ./build.sh. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CrossThinking Press</title>
-<meta name="description" content="CrossThinking Press: books that cross disciplines, published by Scott Axelrod.">
+<meta name="description" content="CrossThinking Press: books that cross
+disciplines, published by Scott Axelrod.">
 <style>
   :root {
     --brown: #5A3E1B;
@@ -53,9 +56,9 @@
     align-items: flex-start;
     margin-top: 1rem;
   }
+  .book > p:first-child { flex: 0 0 11rem; max-width: 40%; margin: 0; }
   .book img {
-    width: 11rem;
-    max-width: 40%;
+    width: 100%;
     border: 1px solid #d8c9a8;
     box-shadow: 0 2px 6px rgba(0,0,0,0.15);
   }
@@ -63,9 +66,10 @@
     margin: 0 0 0.2rem;
     font-size: 1.3rem;
     font-weight: normal;
-    font-style: italic;
   }
-  .book .subtitle { margin: 0 0 0.6rem; font-style: italic; }
+  .book h3 + p { margin-top: 0; font-style: italic; }
+  .book-text p { margin: 0.4rem 0; }
+  .book-text { flex: 1; }
   .book ul { padding-left: 1.2rem; margin: 0.6rem 0 0; }
   .small { font-size: 0.9rem; color: #5b4b36; }
   footer {
@@ -77,7 +81,7 @@
   }
   @media (max-width: 34rem) {
     .book { flex-direction: column; }
-    .book img { max-width: 60%; }
+    .book > p:first-child { max-width: 60%; flex-basis: auto; }
   }
 </style>
 </head>
@@ -88,40 +92,38 @@
 </header>
 
 <main>
-
-  <p>CrossThinking Press publishes books that cross disciplines: literature,
-  philosophy, science, and the questions that connect them.</p>
-
-  <h2>Books</h2>
-
-  <div class="book">
-    <img src="/BOLLI-f26-tales-of-defiance/images/stories_in_a_dystopian_arc.jpg"
-         alt="Front cover illustration: four stories of mind control in a dystopian arc">
-    <div>
-      <h3>Tales of Defiance to Mind Control in the Modern Age</h3>
-      <p class="subtitle">Source Book for a Fall 2026 BOLLI Course</p>
-      <p>Scott Axelrod</p>
-      <p>Four stories of mind control and the people who defy it:
-      Dostoevsky's <em>Notes from Underground</em>, Orwell's <em>1984</em>,
-      the Wachowskis' <em>The Matrix</em>, and Ken Liu's "The Perfect Match,"
-      as read in a course at the Brandeis Osher Lifelong Learning Institute.</p>
-      <ul>
-        <li><a href="/dmc-book/">Free PDF of the book</a></li>
-        <li><a href="/BOLLI-f26-tales-of-defiance/">The course website</a></li>
-        <li>Paperback: coming in January 2027
-          <span class="small">(ISBN 978-0-9882438-1-1)</span></li>
-      </ul>
-    </div>
-  </div>
-
-  <h2>Contact</h2>
-  <p>For permissions, corrections, or other questions:
-  <a href="mailto:info@crossthinkingpress.com">info@crossthinkingpress.com</a></p>
-
+<p>CrossThinking Press publishes books that cross disciplines:
+literature, philosophy, science, and the questions that connect
+them.</p>
+<h2 id="books">Books</h2>
+<div id="tales-of-defiance" class="book">
+<p><img
+src="/BOLLI-f26-tales-of-defiance/images/stories_in_a_dystopian_arc.jpg"
+alt="Front cover illustration: four stories of mind control in a dystopian arc" /></p>
+<section id="tales-of-defiance-to-mind-control-in-the-modern-age"
+class="book-text">
+<h3><em>Tales of Defiance to Mind Control in the Modern Age</em></h3>
+<p>Source Book for a Fall 2026 BOLLI Course</p>
+<p>Scott Axelrod</p>
+<p>Four stories of mind control and the people who defy it: Dostoevsky’s
+<em>Notes from Underground</em>, Orwell’s <em>1984</em>, the Wachowskis’
+<em>The Matrix</em>, and Ken Liu’s “The Perfect Match,” as read in a
+course at the Brandeis Osher Lifelong Learning Institute.</p>
+<ul>
+<li><a href="/dmc-book/">Free PDF of the book</a></li>
+<li><a href="/BOLLI-f26-tales-of-defiance/">The course website</a></li>
+<li>Paperback: coming in January 2027 <span class="small">(ISBN
+978-0-9882438-1-1)</span></li>
+</ul>
+</section>
+</div>
+<h2 id="contact">Contact</h2>
+<p>For permissions, corrections, or other questions: <a
+href="mailto:info@crossthinkingpress.com">info@crossthinkingpress.com</a></p>
 </main>
 
 <footer>
-  CrossThinking Press &middot; Newton, Massachusetts
+  CrossThinking Press · Newton, Massachusetts
 </footer>
 
 </body>
