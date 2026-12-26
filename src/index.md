@@ -31,10 +31,15 @@ Source Book for a Fall 2026 BOLLI Course
 
 Scott Axelrod
 
-Four stories of mind control and the people who defy it: Dostoevsky's
-*Notes from Underground*, Orwell's *1984*, the Wachowskis' *The Matrix*,
-and Ken Liu's "The Perfect Match," as read in a course at the Brandeis
-Osher Lifelong Learning Institute.
+How do we retain our humanity in the face of forces that we perceive as
+systemic and destructive? This source book follows four stories of mind
+control and the people who defy it: Dostoevsky's *Notes from Underground*,
+Orwell's *1984*, the Wachowskis' *The Matrix*, and Ken Liu's "The Perfect
+Match."
+
+It collects the essays, presentations, discussion questions, and imagined
+dialogues from a course at the Brandeis Osher Lifelong Learning Institute,
+with a new preface, an introduction, and an account of how AI was used.
 
 - [Free PDF of the book](/dmc-book/)
 - [The course website](/BOLLI-f26-tales-of-defiance/)
