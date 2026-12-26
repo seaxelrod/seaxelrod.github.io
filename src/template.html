@@ -85,6 +85,13 @@ $endif$
     .book > p:first-child { max-width: 60%; flex-basis: auto; }
   }
 </style>
+<!-- Visit counting with GoatCounter (dashboard: crossthinking.goatcounter.com),
+     using our own copy of its script, js/count.js. The integrity value is
+     filled in by build.sh from that file. allow_frame: count visits shown
+     inside the course site's frame too. -->
+<script>window.goatcounter = {allow_frame: true};</script>
+<script data-goatcounter="https://crossthinking.goatcounter.com/count"
+        async src="/js/count.js" integrity="$sri$"></script>
 </head>
 <body>
 

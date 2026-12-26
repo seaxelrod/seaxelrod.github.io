@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tales of Defiance to Mind Control in the Modern Age (PDF)</title>
+<!-- Source of dmc-book/index.html (build.sh fills in @SRI@). This page,
+     crossthinkingpress.com/dmc-book/, counts the visit with GoatCounter and
+     then forwards to the newest PDF of the course book: the newest GitHub
+     Release of the course repository (made by book_release in
+     DMC_book/make_book.sh). It forwards even if the counting script is
+     blocked or fails: on its error, after a timeout, or (no JavaScript) by
+     the meta refresh below. -->
+<script>
+  var target = 'https://github.com/seaxelrod/BOLLI-f26-tales-of-defiance/releases/latest/download/DMC_book.pdf';
+  var gone = false;
+  function go() { if (!gone) { gone = true; window.location.replace(target); } }
+  setTimeout(go, 1500);
+  window.goatcounter = {no_onload: true, allow_frame: true};
+  function countThenGo() {
+    try {
+      window.goatcounter.count({path: '/dmc-book/', title: 'Course book PDF download'});
+    } catch (e) {}
+    setTimeout(go, 150);  // the count is sent as a beacon, which survives leaving the page
+  }
+</script>
+<script data-goatcounter="https://crossthinking.goatcounter.com/count"
+        src="/js/count.js" integrity="@SRI@"
+        onload="countThenGo()" onerror="go()"></script>
+<noscript>
+<meta http-equiv="refresh" content="0; url=https://github.com/seaxelrod/BOLLI-f26-tales-of-defiance/releases/latest/download/DMC_book.pdf">
+</noscript>
+<style>
+  body { font-family: Georgia, "Times New Roman", serif; background: #FBF7EE;
+         color: #2B2116; max-width: 40rem; margin: 4rem auto; padding: 0 1.5rem; }
+  a { color: #2E4A33; }
+</style>
+</head>
+<body>
+<p>Your download of the PDF of <em>Tales of Defiance to Mind Control in the
+Modern Age</em> should begin in a moment.</p>
+<p>If it doesn't, use
+<a href="https://github.com/seaxelrod/BOLLI-f26-tales-of-defiance/releases/latest/download/DMC_book.pdf">this link</a>.</p>
+<p><a href="/">CrossThinking Press</a></p>
+</body>
+</html>
