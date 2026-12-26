@@ -27,10 +27,17 @@ both `src/index.md` and `index.html`.
 
 Both pages count visits with GoatCounter; the dashboard is at
 https://crossthinking.goatcounter.com/ (account "crossthinking"). Visits
-shown inside the course site's frame are counted too (`allow_frame`). To
-stop counting your own visits, open
-https://crossthinkingpress.com/#toggle-goatcounter once in each browser
-(it is stored in that browser; clearing the site's data undoes it).
+shown inside the course site's frame are counted too (`allow_frame`).
+
+Your own visits: in each browser you use, open
+
+- https://crossthinkingpress.com/#goatcounter-off to stop counting them,
+- https://crossthinkingpress.com/#goatcounter-on to count them again,
+- https://crossthinkingpress.com/#goatcounter-status to see which it is.
+
+The page then shows a line saying what happened. The setting is stored in
+that browser only (clearing the site's data turns counting back on).
+GoatCounter's own #toggle-goatcounter does the same, as a toggle.
 
 ## Pages and anchors
 

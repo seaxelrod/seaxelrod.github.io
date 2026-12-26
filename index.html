@@ -72,6 +72,8 @@ disciplines, published by Scott Axelrod.">
   .book-text { flex: 1; }
   .book ul { padding-left: 1.2rem; margin: 0.6rem 0 0; }
   .small { font-size: 0.9rem; color: #5b4b36; }
+  .gc-note { background: var(--cream); border: 1px solid #d8c9a8;
+             padding: 0.5rem 0.8rem; font-size: 0.95rem; }
   footer {
     text-align: center;
     font-size: 0.9rem;
@@ -89,6 +91,36 @@ disciplines, published by Scott Axelrod.">
      filled in by build.sh from that file. allow_frame: count visits shown
      inside the course site's frame too. -->
 <script>window.goatcounter = {allow_frame: true};</script>
+<!-- Turning counting off or on for your own browser: visit
+     crossthinkingpress.com/#goatcounter-off, #goatcounter-on, or
+     #goatcounter-status. Uses GoatCounter's own opt-out setting (skipgc),
+     and shows a line at the top of the page saying what happened. -->
+<script>
+(function () {
+  var msg = null;
+  try {
+    var off = function () { return localStorage.getItem('skipgc') === 't'; };
+    if (location.hash === '#goatcounter-off') {
+      localStorage.setItem('skipgc', 't');
+      msg = 'Visit counting is now OFF for this browser.';
+    } else if (location.hash === '#goatcounter-on') {
+      localStorage.removeItem('skipgc');
+      msg = 'Visit counting is now ON for this browser.';
+    } else if (location.hash === '#goatcounter-status') {
+      msg = 'Visit counting is ' + (off() ? 'OFF' : 'ON') + ' for this browser.';
+    }
+  } catch (e) {
+    if (/^#goatcounter-/.test(location.hash))
+      msg = 'This browser does not allow the setting to be saved.';
+  }
+  if (msg) document.addEventListener('DOMContentLoaded', function () {
+    var p = document.createElement('p');
+    p.className = 'gc-note';
+    p.textContent = msg;
+    document.querySelector('main').prepend(p);
+  });
+})();
+</script>
 <script data-goatcounter="https://crossthinking.goatcounter.com/count"
         async src="/js/count.js" integrity="sha384-2UjvVpptg4JlEVgJI2PdscrjOjPcil/4F1ZvIMJ81CShQnEDSlPI+l4PfogvTLYi"></script>
 </head>
@@ -131,7 +163,7 @@ href="mailto:info@crossthinkingpress.com">info@crossthinkingpress.com</a></p>
 
 <footer>
   CrossThinking Press · Newton, Massachusetts
-  <br><span class="small">Last updated December 26, 2026, 11:37 AM EST</span>
+  <br><span class="small">Last updated December 26, 2026, 12:09 PM EST</span>
 </footer>
 
 </body>
