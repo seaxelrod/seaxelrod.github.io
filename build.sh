@@ -19,14 +19,3 @@ pandoc src/index.md -f markdown-implicit_figures -t html5 --strip-comments \
 mkdir -p public/dmc-book
 sed "s|@SRI@|$sri|" src/dmc-book.html > public/dmc-book/index.html || exit 1
 echo "Wrote public/index.html (last updated $updated) and public/dmc-book/index.html"
-
-# While GitHub Pages still serves the site (that is, while CNAME exists), it
-# needs the same files in the top folder. Delete this part after the move.
-if [[ -f CNAME ]]; then
-    mkdir -p dmc-book js images
-    cp public/index.html index.html || exit 1
-    cp public/dmc-book/index.html dmc-book/index.html || exit 1
-    cp public/js/count.js js/count.js || exit 1
-    cp public/images/* images/ || exit 1
-    echo "Copied them to the top folder for GitHub Pages"
-fi

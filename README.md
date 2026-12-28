@@ -1,13 +1,14 @@
 # seaxelrod.github.io: the CrossThinking Press website
 
-This repository is the source of **https://crossthinkingpress.com/**. It is
-moving from GitHub Pages to Cloudflare (a Worker with static assets, named
-`crossthinkingpress-com`), which publishes the `public/` folder after every
-push to `main`.
+This repository is the source of **https://crossthinkingpress.com/**, hosted
+on Cloudflare (a Worker with static assets, named `crossthinkingpress-com`).
+Every push to `main` makes Cloudflare publish the `public/` folder. It takes a
+minute or two; watch it in the Worker's Deployments tab.
 
-During the move, `build.sh` also copies the pages to the top folder, where
-GitHub Pages looks for them. The course site stays on GitHub Pages, and
-`public/_redirects` sends its crossthinkingpress.com addresses there.
+The course site is a separate repository and stays on GitHub Pages, at
+https://seaxelrod.github.io/BOLLI-f26-tales-of-defiance/. `public/_redirects`
+sends its crossthinkingpress.com addresses there. Don't rename or transfer the
+course repository: the book's printed links use that address.
 
 ## Files
 
@@ -21,7 +22,7 @@ GitHub Pages looks for them. The course site stays on GitHub Pages, and
 | `public/js/count.js` | our copy of GoatCounter's counting script (from https://gc.zgo.at/count.js); rerun `build.sh` after replacing it |
 | `public/_redirects` | sends the course site's old addresses to GitHub Pages |
 | `wrangler.jsonc` | Cloudflare's settings |
-| `index.html`, `dmc-book/`, `js/`, `images/`, `.nojekyll`, `CNAME` | for GitHub Pages only; remove after the move |
+| `index.html`, `.nojekyll` | for GitHub Pages only: sends https://seaxelrod.github.io/ to crossthinkingpress.com |
 
 To change the home page: edit `src/index.md`, run `./build.sh`, then commit
 everything and push.
@@ -53,4 +54,9 @@ home page has its own anchor (a `::: {.book #ANCHOR}` block in
   the course book on the home page
 - [Course book PDF](https://crossthinkingpress.com/dmc-book/): downloads the
   newest PDF (a GitHub Release of the course repository)
-- [Course website](https://crossthinkingpress.com/BOLLI-f26-tales-of-defiance/)
+- [Course website](https://seaxelrod.github.io/BOLLI-f26-tales-of-defiance/)
+
+## Email
+
+Mail to info@crossthinkingpress.com forwards to Gmail through Cloudflare Email
+Routing. The domain is registered at Porkbun; its DNS is at Cloudflare.
