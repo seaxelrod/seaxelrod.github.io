@@ -51,3 +51,7 @@ with a new preface, an introduction, and an account of how AI was used.
 
 For permissions, corrections, or other questions:
 [info@crossthinkingpress.com](mailto:info@crossthinkingpress.com)
+
+  
+  
+Last modified: Dec. 27, 2026 9:12 pm
