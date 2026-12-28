@@ -1,4 +1,7 @@
 # The course site lives on GitHub Pages; send its old addresses there.
+# ?via=press makes the address differ from the plain one, whose old redirect to
+# crossthinkingpress.com some browsers remember; without it they would go in
+# circles.
 # 302 (temporary) during the move; change to 301 once everything has settled.
-/BOLLI-f26-tales-of-defiance https://seaxelrod.github.io/BOLLI-f26-tales-of-defiance/ 302
-/BOLLI-f26-tales-of-defiance/* https://seaxelrod.github.io/BOLLI-f26-tales-of-defiance/:splat 302
+/BOLLI-f26-tales-of-defiance https://seaxelrod.github.io/BOLLI-f26-tales-of-defiance/?via=press 302
+/BOLLI-f26-tales-of-defiance/* https://seaxelrod.github.io/BOLLI-f26-tales-of-defiance/:splat?via=press 302

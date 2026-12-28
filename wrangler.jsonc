@@ -4,6 +4,8 @@
 {
   "name": "crossthinkingpress-com",
   "compatibility_date": "2026-12-01",
+  // Keep the test address, crossthinkingpress-com.axelrodscott.workers.dev, on.
+  "workers_dev": true,
   "assets": {
     "directory": "./public",
     "html_handling": "auto-trailing-slash",
