@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<!-- The page around the content of src/index.md (pandoc template). Edit the
+     look here, the words in src/index.md, then run ./build.sh. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CrossThinking Press</title>
+<meta name="description" content="CrossThinking Press: books that cross
+disciplines, published by Scott Axelrod.">
+<style>
+  :root {
+    --brown: #5A3E1B;
+    --cream: #F3E7CE;
+    --paper: #FBF7EE;
+    --ink: #2B2116;
+    --link: #2E4A33;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.55;
+  }
+  header {
+    background: var(--brown);
+    color: var(--cream);
+    padding: 2.2rem 1.5rem 1.8rem;
+    text-align: center;
+  }
+  header h1 {
+    margin: 0;
+    font-size: 2.3rem;
+    letter-spacing: 0.04em;
+    font-weight: normal;
+  }
+  main {
+    max-width: 46rem;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 3rem;
+  }
+  h2 {
+    color: var(--brown);
+    font-weight: normal;
+    font-size: 1.5rem;
+    border-bottom: 1px solid var(--cream);
+    padding-bottom: 0.3rem;
+    margin-top: 2.2rem;
+  }
+  a { color: var(--link); }
+  .book {
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+    margin-top: 1rem;
+  }
+  .book > p:first-child { flex: 0 0 11rem; max-width: 40%; margin: 0; }
+  .book img {
+    width: 100%;
+    border: 1px solid #d8c9a8;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  }
+  .book h3 {
+    margin: 0 0 0.2rem;
+    font-size: 1.3rem;
+    font-weight: normal;
+  }
+  .book h3 + p { margin-top: 0; font-style: italic; }
+  .book-text p { margin: 0.4rem 0; }
+  .book-text { flex: 1; }
+  .book ul { padding-left: 1.2rem; margin: 0.6rem 0 0; }
+  .small { font-size: 0.9rem; color: #5b4b36; }
+  .gc-note { background: var(--cream); border: 1px solid #d8c9a8;
+             padding: 0.5rem 0.8rem; font-size: 0.95rem; }
+  footer {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #5b4b36;
+    padding: 1.5rem;
+    border-top: 1px solid var(--cream);
+  }
+  @media (max-width: 34rem) {
+    .book { flex-direction: column; }
+    .book > p:first-child { max-width: 60%; flex-basis: auto; }
+  }
+</style>
+<!-- Visit counting with GoatCounter (dashboard: crossthinking.goatcounter.com),
+     using our own copy of its script, js/count.js. The integrity value is
+     filled in by build.sh from that file. allow_frame: count visits shown
+     inside the course site's frame too. -->
+<script>window.goatcounter = {allow_frame: true};</script>
+<!-- Turning counting off or on for your own browser: visit
+     crossthinkingpress.com/#goatcounter-off, #goatcounter-on, or
+     #goatcounter-status. Uses GoatCounter's own opt-out setting (skipgc),
+     and shows a line at the top of the page saying what happened. -->
+<script>
+(function () {
+  var msg = null;
+  try {
+    var off = function () { return localStorage.getItem('skipgc') === 't'; };
+    if (location.hash === '#goatcounter-off') {
+      localStorage.setItem('skipgc', 't');
+      msg = 'Visit counting is now OFF for this browser.';
+    } else if (location.hash === '#goatcounter-on') {
+      localStorage.removeItem('skipgc');
+      msg = 'Visit counting is now ON for this browser.';
+    } else if (location.hash === '#goatcounter-status') {
+      msg = 'Visit counting is ' + (off() ? 'OFF' : 'ON') + ' for this browser.';
+    }
+  } catch (e) {
+    if (/^#goatcounter-/.test(location.hash))
+      msg = 'This browser does not allow the setting to be saved.';
+  }
+  if (msg) document.addEventListener('DOMContentLoaded', function () {
+    var p = document.createElement('p');
+    p.className = 'gc-note';
+    p.textContent = msg;
+    document.querySelector('main').prepend(p);
+  });
+})();
+</script>
+<script data-goatcounter="https://crossthinking.goatcounter.com/count"
+        async src="/js/count.js" integrity="sha384-2UjvVpptg4JlEVgJI2PdscrjOjPcil/4F1ZvIMJ81CShQnEDSlPI+l4PfogvTLYi"></script>
+</head>
+<body>
+
+<header>
+  <h1>CrossThinking Press</h1>
+</header>
+
+<main>
+<p>CrossThinking Press publishes books that cross disciplines:
+literature, philosophy, science, and the questions that connect
+them.</p>
+<h2 id="books">Books</h2>
+<div id="tales-of-defiance" class="book">
+<p><img src="/images/stories_in_a_dystopian_arc.jpg"
+alt="Front cover illustration: four stories of mind control in a dystopian arc" /></p>
+<section id="tales-of-defiance-to-mind-control-in-the-modern-age"
+class="book-text">
+<h3><em>Tales of Defiance to Mind Control in the Modern Age</em></h3>
+<p>Source Book for a Fall 2026 BOLLI Course</p>
+<p>Scott Axelrod</p>
+<p>How do we retain our humanity in the face of forces that we perceive
+as systemic and destructive? This source book follows four stories of
+mind control and the people who defy it: Dostoevsky’s <em>Notes from
+Underground</em>, Orwell’s <em>1984</em>, the Wachowskis’ <em>The
+Matrix</em>, and Ken Liu’s “The Perfect Match.”</p>
+<p>It collects the essays, presentations, discussion questions, and
+imagined dialogues from a course at the Brandeis Osher Lifelong Learning
+Institute, with a new preface, an introduction, and an account of how AI
+was used.</p>
+<ul>
+<li><a href="/dmc-book/">Free PDF of the book</a></li>
+<li><a href="/BOLLI-f26-tales-of-defiance/">The course website</a></li>
+<li>Paperback: coming in January 2027 <span class="small">(ISBN
+978-0-9882438-1-1)</span></li>
+</ul>
+</section>
+</div>
+<h2 id="contact">Contact</h2>
+<p>For permissions, corrections, or other questions: <a
+href="mailto:info@crossthinkingpress.com">info@crossthinkingpress.com</a></p>
+</main>
+
+<footer>
+  CrossThinking Press · Newton, Massachusetts
+  <br><span class="small">Last updated December 27, 2026, 7:23 PM EST</span>
+</footer>
+
+</body>
+</html>

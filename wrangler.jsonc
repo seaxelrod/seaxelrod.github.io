@@ -1,0 +1,12 @@
+// Cloudflare settings for crossthinkingpress.com. Cloudflare runs "npx wrangler
+// deploy" after each push to main; this file tells it to publish the files in
+// public/ as the website. There is no server code.
+{
+  "name": "crossthinkingpress-com",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

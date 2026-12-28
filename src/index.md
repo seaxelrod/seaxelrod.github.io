@@ -22,7 +22,7 @@ philosophy, science, and the questions that connect them.
 ## Books
 
 ::: {.book #tales-of-defiance}
-![Front cover illustration: four stories of mind control in a dystopian arc](/BOLLI-f26-tales-of-defiance/images/stories_in_a_dystopian_arc.jpg)
+![Front cover illustration: four stories of mind control in a dystopian arc](/images/stories_in_a_dystopian_arc.jpg)
 
 ::: {.book-text}
 ### *Tales of Defiance to Mind Control in the Modern Age*

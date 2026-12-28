@@ -1,10 +1,13 @@
 # seaxelrod.github.io: the CrossThinking Press website
 
-This repository is the GitHub Pages user site for `seaxelrod`, served at
-**https://crossthinkingpress.com/** (custom domain; the `CNAME` file ties it
-to this repository). Every other GitHub Pages site of `seaxelrod` without a
-custom domain of its own appears under it, e.g. the course site at
-https://crossthinkingpress.com/BOLLI-f26-tales-of-defiance/.
+This repository is the source of **https://crossthinkingpress.com/**. It is
+moving from GitHub Pages to Cloudflare (a Worker with static assets, named
+`crossthinkingpress-com`), which publishes the `public/` folder after every
+push to `main`.
+
+During the move, `build.sh` also copies the pages to the top folder, where
+GitHub Pages looks for them. The course site stays on GitHub Pages, and
+`public/_redirects` sends its crossthinkingpress.com addresses there.
 
 ## Files
 
@@ -13,15 +16,15 @@ https://crossthinkingpress.com/BOLLI-f26-tales-of-defiance/.
 | `src/index.md` | the home page's words (pandoc markdown) |
 | `src/template.html` | the home page's design (pandoc template) |
 | `src/dmc-book.html` | source of the PDF redirect page |
-| `build.sh` | makes `index.html` (with a "Last updated" date) and `dmc-book/index.html`, with the integrity value for `js/count.js` |
-| `index.html` | the home page (made by `build.sh`; commit it) |
-| `dmc-book/index.html` | counts the visit, then forwards to the newest PDF of the course book (made by `build.sh`; commit it) |
-| `js/count.js` | our copy of GoatCounter's counting script (from https://gc.zgo.at/count.js); rerun `build.sh` after replacing it |
-| `.nojekyll` | stops GitHub Pages from running Jekyll on the markdown |
-| `CNAME` | the custom domain (made by GitHub; keep it) |
+| `build.sh` | makes `public/index.html` (with a "Last updated" date) and `public/dmc-book/index.html`, with the integrity value for `count.js` |
+| `public/` | everything Cloudflare publishes: the built pages, `404.html`, images, scripts |
+| `public/js/count.js` | our copy of GoatCounter's counting script (from https://gc.zgo.at/count.js); rerun `build.sh` after replacing it |
+| `public/_redirects` | sends the course site's old addresses to GitHub Pages |
+| `wrangler.jsonc` | Cloudflare's settings |
+| `index.html`, `dmc-book/`, `js/`, `images/`, `.nojekyll`, `CNAME` | for GitHub Pages only; remove after the move |
 
-To change the home page: edit `src/index.md`, run `./build.sh`, and commit
-both `src/index.md` and `index.html`.
+To change the home page: edit `src/index.md`, run `./build.sh`, then commit
+everything and push.
 
 ## Visit counting
 
